@@ -1,0 +1,4 @@
+// This is the main entry point for running tests
+// 
+all_tests:
+	make test

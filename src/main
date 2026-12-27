@@ -1,0 +1,7 @@
+// This is a placeholder for the main function to start the Raft consensus state machine. It should not be used directly and is intended as an example.
+#include <raft.h>
+
+int main() {
+    // Initialize and run the Raft instance
+    return 0;
+}
